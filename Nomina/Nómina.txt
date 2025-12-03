@@ -1,0 +1,31 @@
+Nombre = Juan
+Apellidos = Alzate
+Cargo = DIRECTIVO
+Género = FEMENINO
+Salario = $10.0
+Días trabajados = 30
+Otros ingresos = $5.0
+Pagos saludo = $5.0
+Aportes pensiones = $10.0
+---------
+Nombre = Juli
+Apellidos = Mosquera
+Cargo = ESTRATÉGICO
+Género = FEMENINO
+Salario = $21.0
+Días trabajados = 15
+Otros ingresos = $12.0
+Pagos saludo = $53.0
+Aportes pensiones = $12.0
+---------
+Nombre = Walter
+Apellidos = Arboleda
+Cargo = OPERATIVO
+Género = FEMENINO
+Salario = $21.0
+Días trabajados = 18
+Otros ingresos = $21.0
+Pagos saludo = $53.0
+Aportes pensiones = $12.0
+---------
+Total nómina = $886,00
